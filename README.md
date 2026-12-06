@@ -1,4 +1,4 @@
-[![competition](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/c/news-image-20261206) [![reward](https://make.fun/badge/news-image-20261206/candaraz/news-image-20261206/reward.svg)](https://make.fun/c/news-image-20261206)
+[![competition](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/c/news-image-20261206) [![reward](https://make.fun/badge/news-image-20261206/candaraz/news-image-20261206/reward.svg)](https://make.fun/c/news-image-20261206) [![rank](https://make.fun/badge/news-image-20261206/candaraz/news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard)
 
 # THE SUNDAY WORLD — Sunday 6 December 2026
 
@@ -10,6 +10,9 @@ reconnected, Gaza's flooded tents, Saudi–Houthi strikes, Waltz named press sec
 a dotted world map with numbered pins, a 30-item digest, a UTC timeline, and a DATE CHECK
 box naming the adjacent-day items deliberately left out (Fujian tunnel fire, Nepal's
 3,915, Bolton, Kim–Xi, Sarov, US jobs).
+
+Live standing: see the [leaderboard](https://make.fun/bounty/news-image-20261206/leaderboard)
+for this entry's current rank.
 
 ## How it runs
 
