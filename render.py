@@ -2,7 +2,7 @@
 """Render THE SUNDAY WORLD — one-day world news front page, Sun 6 Dec 2026.
 
 Draws a 1024x1024 PNG front page with Pillow at build time only. The graded
-program (main.ts) only copies the committed entry.png. All 38 stories were
+program (main.ts) only copies the committed entry.png. All 42 stories were
 verified against dated articles; see research notes in the daily loop log.
 Deterministic: no clock, no randomness, no network.
 """
@@ -390,7 +390,7 @@ d.rounded_rectangle([MX, MY, MX + MW, MY + MH], radius=4, fill=(232, 238, 242),
                     outline=BORDER, width=1)
 d.text((MX + 10, MY + 4), "WHERE SUNDAY HAPPENED — pins are story numbers",
        font=SANS_B(11), fill=NAVY)
-d.text((MX + MW - 10, MY + 4), "6 continents · 38 stories", font=SANS_B(11),
+d.text((MX + MW - 10, MY + 4), "6 continents · 42 stories", font=SANS_B(11),
        fill=NAVY, anchor="ra")
 for ri, row in enumerate(MAP_ROWS):
     for ci, ch in enumerate(row):
@@ -446,13 +446,17 @@ DIGEST = [
     (36, "TEXAS", "Supreme Court rejected Hasan's second emergency plea"),
     (37, "GENEVA", "Game 10 starts 15:00 CET; Gukesh has the white pieces"),
     (38, "GAZA", "WHO counts 570 meningitis cases since mid-October"),
+    (39, "WASHINGTON", "Trump calls the execution 'an Act of Justice'"),
+    (40, "DOHA", "Metreweli: Russia's wealth fund 'bled dry', fuel short"),
+    (41, "ABU DHABI", "Russell 3rd, Verstappen 4th on the grid for the finale"),
+    (42, "WASHINGTON", "Waltz first man as press secretary since 2017"),
 ]
 fnum, fitem = SANS_B(11), SANS(11)
 for i, (n, place, txt) in enumerate(DIGEST):
-    col = i // 13
-    row = i % 13
+    col = i // 15
+    row = i % 15
     x = 10 if col == 0 else 522
-    y = DY + 24 + row * 13
+    y = DY + 20 + row * 12
     d.text((x, y), f"{n}", font=fnum, fill=RED)
     d.text((x + 24, y), f"{place} — {txt}", font=fitem, fill=INK)
 
@@ -478,7 +482,7 @@ d.text((10, FY + 12),
        "CLAIM = one side's account, not independently confirmed. Every story happened or was first reported Sun 6 Dec 2026 (any zone);",
        font=SANS(10), fill=MUTED)
 d.text((10, FY + 24),
-       "Saturday events in the Americas are Sunday in Asia–Pacific. THE WORLD IN ONE DAY · 6 DECEMBER 2026 · 38 STORIES.",
+       "Saturday events in the Americas are Sunday in Asia–Pacific. THE WORLD IN ONE DAY · 6 DECEMBER 2026 · 42 STORIES.",
        font=SANS_B(10), fill=NAVY)
 
 img.save("entry.png", optimize=True)

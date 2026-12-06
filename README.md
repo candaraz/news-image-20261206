@@ -2,12 +2,12 @@
 
 # THE SUNDAY WORLD — Sunday 6 December 2026
 
-One image that sums up the world's news of Sunday 6 December 2026: **38 stories**,
+One image that sums up the world's news of Sunday 6 December 2026: **42 stories**,
 all verified against dated articles — 12 illustrated cards (Fort Hood firing-squad
 execution, F-16 down near Hormuz, Reko Diq siege ends, MI6's 600,000 figure, Hadjar's
 maiden F1 pole, chess Game 10, Bitcoin's slide, Gambia's marble vote, Zaporizhzhia
 reconnected, Gaza's flooded tents, Saudi–Houthi strikes, Waltz named press secretary),
-a dotted world map with numbered pins, a 26-item digest, a UTC timeline, and a DATE CHECK
+a dotted world map with numbered pins, a 30-item digest, a UTC timeline, and a DATE CHECK
 box naming the adjacent-day items deliberately left out (Fujian tunnel fire, Nepal's
 3,915, Bolton, Kim–Xi, Sarov, US jobs).
 
